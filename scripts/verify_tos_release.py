@@ -14,7 +14,7 @@ CHANNELS = {
     "general": ("IFLYADLib.podspec", "IFLYADLib-modelA-{version}.zip",
         {"IFLYAd" + name: "IFLYAd" + name + ".xcframework.zip"
          for name in ("Core", "VideoUI", "Banner", "Splash", "Interstitial", "NativeFeed", "Reward")}),
-    "zjys": ("ZJ_YSAdSDK.podspec", "ZJ_YSAdSDK-{version}.zip", {"ZJ_YSAdSDK": "ZJ_YSAdSDK.xcframework.zip"}),
+    "zjys": ("ZJ_IFLYAdSDK.podspec", "ZJ_IFLYAdSDK-{version}.zip", {"ZJ_IFLYAdSDK": "ZJ_IFLYAdSDK.xcframework.zip"}),
     "ys": ("YSIFLYADLib.podspec", "YSIFLYADLib-{version}.zip", {"YSIFLYADLib": "YSIFLYADLib.xcframework.zip"}),
     "yt": ("YTIFLYADLib.podspec", "YTIFLYADLib-{version}.zip", {"YTIFLYADLib": "YTIFLYADLib.xcframework.zip"}),
     "youku": ("YKIFLYADLib.podspec", "YKIFLYADLib-{version}.zip", {"IFLYADLib": "IFLYADLib.xcframework.zip"}),

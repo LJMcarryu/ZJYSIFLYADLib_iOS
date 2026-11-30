@@ -6,25 +6,25 @@
 import PackageDescription
 
 let package = Package(
-    name: "ZJ_YSAdSDK",
-    // 6.5.5 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
+    name: "ZJ_IFLYAdSDK",
+    // 6.5.6 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
     platforms: [
         .iOS("11.0"),
     ],
     products: [
-        .library(name: "ZJ_YSAdSDK", targets: ["ZJ_YSAdSDK", "ZJ_YSAdSDKResources"]),
+        .library(name: "ZJ_IFLYAdSDK", targets: ["ZJ_IFLYAdSDK", "ZJ_IFLYAdSDKResources"]),
     ],
     targets: [
         .binaryTarget(
-            name: "ZJ_YSAdSDK",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/zjys/ZJ_YSAdSDK.xcframework.zip",
-            checksum: "1bbc004fbd3f68132ecee7ecdfd13f26e69a137c6cebb58b6c40e2d03b4cd379"
+            name: "ZJ_IFLYAdSDK",
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+            checksum: "08d2831673cb681dfdbdbc96a80050ca9d521cd1edd45f7e987568b8f7f50c7c"
         ),
         .target(
-            name: "ZJ_YSAdSDKResources",
-            path: "spm/ZJ_YSAdSDKResources",
+            name: "ZJ_IFLYAdSDKResources",
+            path: "spm/ZJ_IFLYAdSDKResources",
             resources: [
-                .copy("ZJ_YSAdSDK.bundle"),
+                .copy("ZJ_IFLYAdSDK.bundle"),
             ]
         ),
     ]

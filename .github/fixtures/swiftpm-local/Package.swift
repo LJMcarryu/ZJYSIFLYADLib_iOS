@@ -6,26 +6,26 @@
 import PackageDescription
 
 let package = Package(
-    name: "ZJ_YSAdSDKReleaseValidation",
+    name: "ZJ_IFLYAdSDKReleaseValidation",
     platforms: [
         .iOS("11.0"),
     ],
     products: [
         .library(
-            name: "ZJ_YSAdSDK",
-            targets: ["ZJ_YSAdSDK", "ZJ_YSAdSDKResources"]
+            name: "ZJ_IFLYAdSDK",
+            targets: ["ZJ_IFLYAdSDK", "ZJ_IFLYAdSDKResources"]
         ),
     ],
     targets: [
         .binaryTarget(
-            name: "ZJ_YSAdSDK",
-            path: "ZJ_YSAdSDK.xcframework"
+            name: "ZJ_IFLYAdSDK",
+            path: "ZJ_IFLYAdSDK.xcframework"
         ),
         .target(
-            name: "ZJ_YSAdSDKResources",
-            path: "spm/ZJ_YSAdSDKResources",
+            name: "ZJ_IFLYAdSDKResources",
+            path: "spm/ZJ_IFLYAdSDKResources",
             resources: [
-                .copy("ZJ_YSAdSDK.bundle"),
+                .copy("ZJ_IFLYAdSDK.bundle"),
             ]
         ),
     ]

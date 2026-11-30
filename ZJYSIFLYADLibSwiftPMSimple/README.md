@@ -1,6 +1,6 @@
 # SwiftPM 接入示例
 
-此独立示例固定使用 SDK `6.5.5`；仓库当前发布版本另见[根 README](../README.md)。工程包含与本仓 CocoaPods Demo 对应的广告示例页面，应用 Bundle Identifier 独立，可以分别安装对比。示例源码是生成时的独立副本。
+此独立示例固定使用 SDK `6.5.6`；仓库当前发布版本另见[根 README](../README.md)。工程包含与本仓 CocoaPods Demo 对应的广告示例页面，应用 Bundle Identifier 独立，可以分别安装对比。示例源码是生成时的独立副本。
 
 ## 获取示例
 
@@ -21,13 +21,13 @@ cd ZJYSIFLYADLib_iOS/ZJYSIFLYADLibSwiftPMSimple
 open ZJYSIFLYADLibSwiftPMSimple.xcworkspace
 ```
 
-Xcode 自动从 `https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS.git` 解析 **Exact Version 6.5.5**，选择的 Product 为 **ZJ_YSAdSDK**；二进制从 TOS 下载。首次解析后检查共享 workspace 的 `Package.resolved`。解析后核对版本与提交；更新依赖时重新生成并提交锁文件，勿手工修改。初次构建需联网，后续不要同时添加 Pods 或手动 framework。
+Xcode 自动从 `https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS.git` 解析 **Exact Version 6.5.6**，选择的 Product 为 **ZJ_IFLYAdSDK**；二进制从 TOS 下载。首次解析后检查共享 workspace 的 `Package.resolved`。解析后核对版本与提交；更新依赖时重新生成并提交锁文件，勿手工修改。初次构建需联网，后续不要同时添加 Pods 或手动 framework。
 
 在 Xcode 选择 **ZJYSIFLYADLibSwiftPMSimple** scheme，再选择模拟器或真机。真机运行时设置自己的 Team 与 Bundle Identifier，替换源码 `Supporting Files` 中的广告位配置。示例 ID 不保证填充。工程最低声明 iOS 11.0，实际可用系统范围需结合所用 Xcode 与 SDK 验证。
 
 App target 已配置 `$(inherited) -ObjC`、`AdSupport.framework` 和 Optional 的 `AppTrackingTransparency.framework`。请保留应用隐私流程与系统授权处理；构建通过不代表广告已成功加载或展示。
 
-页面使用与各广告形式 API 见[接入指南](../docs/接入指南/README.md)；广告位宏、页面按钮与回调观察见 [CocoaPods 示例说明](../ZJ_YSAdSDKSimple/README.md)。本副本的源码目录仍为 `ZJ_YSAdSDKSimple/`，请修改本副本中的配置文件。运行后检查首页 SDK 版本；日志或请求失败须按实际回调和系统日志定位，编译通过与广告有填充分开检查。
+页面使用与各广告形式 API 见[接入指南](../docs/接入指南/README.md)；广告位宏、页面按钮与回调观察见 [CocoaPods 示例说明](../ZJ_IFLYAdSDKSimple/README.md)。本副本的源码目录仍为 `ZJ_IFLYAdSDKSimple/`，请修改本副本中的配置文件。运行后检查首页 SDK 版本；日志或请求失败须按实际回调和系统日志定位，编译通过与广告有填充分开检查。
 
 ## 构建检查
 

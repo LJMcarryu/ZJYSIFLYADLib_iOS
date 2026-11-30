@@ -11,18 +11,18 @@
     ".gitignore",
     "release-state.json",
     "Package.swift",
-    "ZJ_YSAdSDK.podspec"
+    "ZJ_IFLYAdSDK.podspec"
   ],
   "package": {
     "manifest": "Package.swift",
-    "podspec": "ZJ_YSAdSDK.podspec"
+    "podspec": "ZJ_IFLYAdSDK.podspec"
   },
   "demo": {
-    "root": "ZJ_YSAdSDKSimple",
-    "readme": "ZJ_YSAdSDKSimple/README.md",
-    "podfile": "ZJ_YSAdSDKSimple/Podfile",
-    "project": "ZJ_YSAdSDKSimple/ZJ_YSAdSDKSimple.xcodeproj",
-    "scheme": "ZJ_YSAdSDKSimple"
+    "root": "ZJ_IFLYAdSDKSimple",
+    "readme": "ZJ_IFLYAdSDKSimple/README.md",
+    "podfile": "ZJ_IFLYAdSDKSimple/Podfile",
+    "project": "ZJ_IFLYAdSDKSimple/ZJ_IFLYAdSDKSimple.xcodeproj",
+    "scheme": "ZJ_IFLYAdSDKSimple"
   },
   "docs": {
     "index": "docs/接入指南/README.md",

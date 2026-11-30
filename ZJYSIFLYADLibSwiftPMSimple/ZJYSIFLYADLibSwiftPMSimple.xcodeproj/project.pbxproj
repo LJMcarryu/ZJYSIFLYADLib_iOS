@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		72C1CAB2B3EAA75B4BC0D609 /* AdSupport.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7716264D07BE4E471CB1C2EB /* AdSupport.framework */; };
 		8F0AA681CCA613D0806312DF /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0253184DE749700D0904D85D /* AppTrackingTransparency.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
-		A3C1DC478A1A697754D0ADD3 /* ZJ_YSAdSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 796FC7F54C9861C5F99A4CBF /* ZJ_YSAdSDK */; };
+		A3C1DC478A1A697754D0ADD3 /* ZJ_IFLYAdSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 796FC7F54C9861C5F99A4CBF /* ZJ_IFLYAdSDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,7 +19,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		84320C542D75455F0051F812 /* Exceptions for "ZJ_YSAdSDKSimple" folder in "ZJYSIFLYADLibSwiftPMSimple" target */ = {
+		84320C542D75455F0051F812 /* Exceptions for "ZJ_IFLYAdSDKSimple" folder in "ZJYSIFLYADLibSwiftPMSimple" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -29,12 +29,12 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		84320C3F2D75455C0051F812 /* ZJ_YSAdSDKSimple */ = {
+		84320C3F2D75455C0051F812 /* ZJ_IFLYAdSDKSimple */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				84320C542D75455F0051F812 /* Exceptions for "ZJ_YSAdSDKSimple" folder in "ZJYSIFLYADLibSwiftPMSimple" target */,
+				84320C542D75455F0051F812 /* Exceptions for "ZJ_IFLYAdSDKSimple" folder in "ZJYSIFLYADLibSwiftPMSimple" target */,
 			);
-			path = ZJ_YSAdSDKSimple;
+			path = ZJ_IFLYAdSDKSimple;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -46,7 +46,7 @@
 			files = (
 				72C1CAB2B3EAA75B4BC0D609 /* AdSupport.framework in Frameworks */,
 				8F0AA681CCA613D0806312DF /* AppTrackingTransparency.framework in Frameworks */,
-				A3C1DC478A1A697754D0ADD3 /* ZJ_YSAdSDK in Frameworks */,
+				A3C1DC478A1A697754D0ADD3 /* ZJ_IFLYAdSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -56,7 +56,7 @@
 		84320C342D75455C0051F812 = {
 			isa = PBXGroup;
 			children = (
-				84320C3F2D75455C0051F812 /* ZJ_YSAdSDKSimple */,
+				84320C3F2D75455C0051F812 /* ZJ_IFLYAdSDKSimple */,
 				84320C3E2D75455C0051F812 /* Products */,
 				EDFC175E6D7532D3DFC63685 /* Frameworks */,
 			);
@@ -95,11 +95,11 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				84320C3F2D75455C0051F812 /* ZJ_YSAdSDKSimple */,
+				84320C3F2D75455C0051F812 /* ZJ_IFLYAdSDKSimple */,
 			);
 			name = ZJYSIFLYADLibSwiftPMSimple;
 			packageProductDependencies = (
-				796FC7F54C9861C5F99A4CBF /* ZJ_YSAdSDK */,
+				796FC7F54C9861C5F99A4CBF /* ZJ_IFLYAdSDK */,
 			);
 			productName = ZJYSIFLYADLibSwiftPMSimple;
 			productReference = 84320C3D2D75455C0051F812 /* ZJYSIFLYADLibSwiftPMSimple.app */;
@@ -171,9 +171,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "$(PROJECT_DIR)/ZJ_YSAdSDKSimple/Supporting Files/ZJ_IFLYAdPrefixHeader.pch";
+				GCC_PREFIX_HEADER = "$(PROJECT_DIR)/ZJ_IFLYAdSDKSimple/Supporting Files/ZJ_IFLYAdPrefixHeader.pch";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ZJ_YSAdSDKSimple/Info.plist;
+				INFOPLIST_FILE = ZJ_IFLYAdSDKSimple/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -207,9 +207,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "$(PROJECT_DIR)/ZJ_YSAdSDKSimple/Supporting Files/ZJ_IFLYAdPrefixHeader.pch";
+				GCC_PREFIX_HEADER = "$(PROJECT_DIR)/ZJ_IFLYAdSDKSimple/Supporting Files/ZJ_IFLYAdPrefixHeader.pch";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ZJ_YSAdSDKSimple/Info.plist;
+				INFOPLIST_FILE = ZJ_IFLYAdSDKSimple/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -379,16 +379,16 @@
 			repositoryURL = "https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS.git";
 			requirement = {
 				kind = exactVersion;
-				version = "6.5.5";
+				version = "6.5.6";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		796FC7F54C9861C5F99A4CBF /* ZJ_YSAdSDK */ = {
+		796FC7F54C9861C5F99A4CBF /* ZJ_IFLYAdSDK */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = EDB288FD69F722F8B6EE7A46 /* XCRemoteSwiftPackageReference "ZJYSIFLYADLib_iOS" */;
-			productName = ZJ_YSAdSDK;
+			productName = ZJ_IFLYAdSDK;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
