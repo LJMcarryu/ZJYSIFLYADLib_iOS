@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		21B211055049AFE5D8D3A178 /* ZJ_IFLYAdSDK.bundle in Resources */ = {isa = PBXBuildFile; fileRef = D750A9E46C64C3B73ED261BD /* ZJ_IFLYAdSDK.bundle */; };
+		21B211055049AFE5D8D3A178 /* ZJ_YSAdSDK.bundle in Resources */ = {isa = PBXBuildFile; fileRef = D750A9E46C64C3B73ED261BD /* ZJ_YSAdSDK.bundle */; };
 		A92C946D57252EAF023D39E9 /* AdSupport.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8E39F266A903DED678307C6D /* AdSupport.framework */; };
 		E36286BFBEC36EB12C9B348D /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6DED47A0FF815DFB9543A37D /* AppTrackingTransparency.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
 		ED115A31FD514E057F45D505 /* ZJ_IFLYAdSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D929574F6AFE623288CB1DE /* ZJ_IFLYAdSDK.xcframework */; };
@@ -18,7 +18,7 @@
 		84320C3D2D75455C0051F812 /* ZJYSIFLYADLibManualSimple.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZJYSIFLYADLibManualSimple.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E39F266A903DED678307C6D /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
 		9D929574F6AFE623288CB1DE /* ZJ_IFLYAdSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = ZJ_IFLYAdSDK.xcframework; sourceTree = "<group>"; };
-		D750A9E46C64C3B73ED261BD /* ZJ_IFLYAdSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.cfbundle; path = ZJ_IFLYAdSDK.bundle; sourceTree = "<group>"; };
+		D750A9E46C64C3B73ED261BD /* ZJ_YSAdSDK.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.cfbundle; path = ZJ_YSAdSDK.bundle; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -68,7 +68,7 @@
 		39F5099E2FA4FFFD7FF5B171 /* SDK 资源 */ = {
 			isa = PBXGroup;
 			children = (
-				D750A9E46C64C3B73ED261BD /* ZJ_IFLYAdSDK.bundle */,
+				D750A9E46C64C3B73ED261BD /* ZJ_YSAdSDK.bundle */,
 			);
 			name = "SDK 资源";
 			path = SDKResources;
@@ -164,7 +164,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				21B211055049AFE5D8D3A178 /* ZJ_IFLYAdSDK.bundle in Resources */,
+				21B211055049AFE5D8D3A178 /* ZJ_YSAdSDK.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

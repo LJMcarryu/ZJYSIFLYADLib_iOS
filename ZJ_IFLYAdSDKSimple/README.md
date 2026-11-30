@@ -1,16 +1,16 @@
 # ZJ 萤石广告接入示例
 
-本工程使用 `ZJ_IFLYAdSDK 6.5.6`，演示开屏、插屏和自渲染信息流，支持信息流列表复用及视频素材。SDK 不包含激励广告。
+本工程使用 `ZJ_IFLYAdSDK 6.5.7`，演示开屏、插屏和自渲染信息流，支持信息流列表复用及视频素材。SDK 不包含激励广告。
 
 先按本文运行和替换广告位；将能力接入自己的 App 时，参考[SDK 接入说明](../README.md)与各页面代码。
 
-本示例的 `Podfile` 固定版本为 `6.5.6`；窗口与 Scene 的接入条件见[广告加载与展示](../docs/接入指南/广告加载与展示.md#展示窗口与-scene)。
+本示例的 `Podfile` 固定版本为 `6.5.7`；窗口与 Scene 的接入条件见[广告加载与展示](../docs/接入指南/广告加载与展示.md#展示窗口与-scene)。
 
 ## 下载入口与版本
 
-无需 Git 时，可下载 [GitHub main 分支源码 ZIP](https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS/archive/refs/heads/main.zip)，解压后进入 `ZJYSIFLYADLib_iOS-main/ZJ_IFLYAdSDKSimple/`，再执行下方安装命令。不要只下载 `.xcodeproj`。使用 Git 的命令见下文；已有副本先确认本页与 Podfile 都固定 SDK `6.5.6`。
+无需 Git 时，可下载 [GitHub main 分支源码 ZIP](https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS/archive/refs/heads/main.zip)，解压后进入 `ZJYSIFLYADLib_iOS-main/ZJ_IFLYAdSDKSimple/`，再执行下方安装命令。不要只下载 `.xcodeproj`。使用 Git 的命令见下文；已有副本先确认本页与 Podfile 都固定 SDK `6.5.7`。
 
-依赖安装后核对 `Podfile.lock` 中 `ZJ_IFLYAdSDK` 为 `6.5.6`。版本找不到或锁文件冲突的处理见[安装指南](../docs/接入指南/安装与资源配置.md#cocoapods)。
+依赖安装后核对 `Podfile.lock` 中 `ZJ_IFLYAdSDK` 为 `6.5.7`。版本找不到或锁文件冲突的处理见[安装指南](../docs/接入指南/安装与资源配置.md#cocoapods)。
 
 ## 从下载到运行
 
@@ -26,9 +26,9 @@ open ZJ_IFLYAdSDKSimple.xcworkspace
 1. 在 Xcode 选择 `ZJ_IFLYAdSDKSimple` scheme 和模拟器或已连接的 iPhone。
 2. 真机运行前，在 App target 的 **Signing & Capabilities** 选择自己的 Team；必要时将 Bundle Identifier 改为自己的标识。
 3. 按下文替换广告位，确认后台授权的 App 信息与当前 App 一致，然后运行。
-4. 首页应显示 `SDK Version: 6.5.6`。示例的 `Podfile` 固定使用 `6.5.6`，示例页面可以随本仓库更新。
+4. 首页应显示 `SDK Version: 6.5.7`。示例的 `Podfile` 固定使用 `6.5.7`，示例页面可以随本仓库更新。
 
-使用 CocoaPods 后始终打开 `.xcworkspace`。它自动加入 `ZJ_IFLYAdSDK.bundle`（含隐私清单）和 `-ObjC`；不需再手工嵌入静态 framework。其他安装方式见[SDK 接入说明](../docs/接入指南/安装与资源配置.md)。
+使用 CocoaPods 后始终打开 `.xcworkspace`。它自动加入 `ZJ_YSAdSDK.bundle`（含隐私清单）和 `-ObjC`；不需再手工嵌入静态 framework。其他安装方式见[SDK 接入说明](../docs/接入指南/安装与资源配置.md)。
 
 ## 配置广告位与请求
 
@@ -93,7 +93,7 @@ SDK 不要求额外 App ID 初始化。广告位须与媒体获授权的 App 和
 | 信息流挂载失败 | 查看错误码和描述，检查主线程、素材完整性、容器布局及视频 `videoView`；完整规则见[信息流接入指南](../docs/接入指南/广告加载与展示.md#自渲染信息流) |
 | 信息流回屏为空 | 确认数据层仍持同一个 Ad，离屏只按具体容器 detach；如果已过期，释放旧对象后请求新广告 |
 | IDFA 为空 | 检查 ATT 状态；拒绝/未决定时为空是预期行为，授权后在新请求中重新读取 |
-| 视频/图标缺失 | 核对 App 中存在一份 `ZJ_IFLYAdSDK.bundle`，并检查素材下载错误；不要重复拷贝资源或重复接入不同渠道 SDK |
+| 视频/图标缺失 | 核对 App 中存在一份 `ZJ_YSAdSDK.bundle`，并检查素材下载错误；不要重复拷贝资源或重复接入不同渠道 SDK |
 
 先查[错误处理与反馈](../docs/接入指南/错误处理与反馈.md)；仍需帮助时通过双方约定的支持渠道反馈，附 SDK/iOS/Xcode 版本、真机或模拟器、页面与操作顺序、错误码和脱敏后的日志。版本变化见[更新记录](../CHANGELOG.md)。
 

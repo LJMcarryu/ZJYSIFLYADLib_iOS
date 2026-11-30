@@ -25,7 +25,7 @@ let package = Package(
             name: "ZJ_IFLYAdSDKResources",
             path: "spm/ZJ_IFLYAdSDKResources",
             resources: [
-                .copy("ZJ_IFLYAdSDK.bundle"),
+                .copy("ZJ_YSAdSDK.bundle"),
             ]
         ),
     ]

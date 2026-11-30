@@ -1,8 +1,14 @@
 # 更新记录
 
+## [6.5.7] - 发布说明
+
+<!-- ifly-release-status: {"version":"6.5.7","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/fast-release-record.json"} -->
+
+本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+
 ## [6.5.6] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.5.6","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/fast-release-record.json"} -->
+
 
 本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
 

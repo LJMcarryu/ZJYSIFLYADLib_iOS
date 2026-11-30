@@ -4,31 +4,31 @@
   "distributionBackend": "tos",
   "phase": "FAST_PUBLISHED",
   "verification": "not-run",
-  "version": "6.5.6",
+  "version": "6.5.7",
   "channel": "zjys",
   "repository": "LJMcarryu/ZJYSIFLYADLib_iOS",
-  "releaseRecordUrl": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/fast-release-record.json",
+  "releaseRecordUrl": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/fast-release-record.json",
   "assets": [
     {
-      "name": "ZJ_IFLYAdSDK-6.5.6.zip",
-      "size": 3521175,
-      "sha256": "6be78a6cbdfc49e014c07a0346c80bb2a2e920752375fb4973b9d5883d97be8c",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/ZJ_IFLYAdSDK-6.5.6.zip",
-      "key": "ios_sdk/6.5.6/zjys/ZJ_IFLYAdSDK-6.5.6.zip"
+      "name": "ZJ_IFLYAdSDK-6.5.7.zip",
+      "size": 3521138,
+      "sha256": "58d919120c5d7718171d59982f749f0fb61cfbfbd8a2c09f31528af7e052ca36",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK-6.5.7.zip",
+      "key": "ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK-6.5.7.zip"
     },
     {
       "name": "ZJ_IFLYAdSDK.xcframework.zip",
-      "size": 3482100,
-      "sha256": "08d2831673cb681dfdbdbc96a80050ca9d521cd1edd45f7e987568b8f7f50c7c",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/ZJ_IFLYAdSDK.xcframework.zip",
-      "key": "ios_sdk/6.5.6/zjys/ZJ_IFLYAdSDK.xcframework.zip"
+      "size": 3482119,
+      "sha256": "0e6091e3d1cdded249b7d256f7a73bfbb8dc9569f057e7c81e8eecd801d3d2e0",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+      "key": "ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip"
     },
     {
       "name": "checksums.txt",
       "size": 292,
-      "sha256": "d27b2719311553ef2e1133791c2518e51f3626cc99cd3f00b8ae0eea976b6da5",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.6/zjys/checksums.txt",
-      "key": "ios_sdk/6.5.6/zjys/checksums.txt"
+      "sha256": "ed401b7d3821dc8005ce27ef283f249862df9b3dc973b9eec1e1639796250932",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/checksums.txt",
+      "key": "ios_sdk/6.5.7/zjys/checksums.txt"
     }
   ]
 }
