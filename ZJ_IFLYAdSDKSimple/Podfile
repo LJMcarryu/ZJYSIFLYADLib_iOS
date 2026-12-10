@@ -6,5 +6,5 @@ platform :ios, '11.0'
 
 target 'ZJ_IFLYAdSDKSimple' do
   use_frameworks!
-  pod 'ZJ_IFLYAdSDK', :podspec => 'https://raw.githubusercontent.com/LJMcarryu/ZJYSIFLYADLib_iOS/6.5.7/ZJ_IFLYAdSDK.podspec'
+  pod 'ZJ_IFLYAdSDK', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.podspec'
 end

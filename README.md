@@ -1,22 +1,22 @@
 # ZJ 萤石广告 SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.5.7`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.6.0`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
 
-<!-- ifly-release-status: {"version":"6.5.7","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/fast-release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/fast-release-record.json"} -->
 
 <!-- ifly-fast-release-notice:end -->
 
 提供开屏、插屏和自渲染信息流，支持图片与视频素材，最低 iOS 11.0。
 
-本仓提供 `6.5.7` 版本的接入材料，支持 CocoaPods、SwiftPM 和手动集成。实际发布进度以 `release-state.json` 为准。
+本仓提供 `6.6.0` 版本的接入材料，支持 Swift Package Manager（推荐）、CocoaPods 和手动集成。实际发布进度以 `release-state.json` 为准。
 
 ## 三种接入示例
 
 | 接入方式 | 独立示例 | 首次准备 |
 | --- | --- | --- |
-| CocoaPods | [ZJ_IFLYAdSDKSimple](ZJ_IFLYAdSDKSimple/README.md) | 在示例目录运行 `pod install` |
 | SwiftPM | [ZJYSIFLYADLibSwiftPMSimple](ZJYSIFLYADLibSwiftPMSimple/README.md) | 直接打开示例 workspace，Xcode 解析远程包 |
+| CocoaPods | [ZJ_IFLYAdSDKSimple](ZJ_IFLYAdSDKSimple/README.md) | 在示例目录运行 `pod install` |
 | 手动集成 | [ZJYSIFLYADLibManualSimple](ZJYSIFLYADLibManualSimple/README.md) | 运行示例内 `准备SDK.py`，再打开 workspace |
 
 各示例固定的 SDK 版本与运行步骤以其 README 为准。一次只选择一种集成方式。

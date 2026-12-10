@@ -379,7 +379,7 @@
 			repositoryURL = "https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS.git";
 			requirement = {
 				kind = exactVersion;
-				version = "6.5.7";
+				version = "6.6.0";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

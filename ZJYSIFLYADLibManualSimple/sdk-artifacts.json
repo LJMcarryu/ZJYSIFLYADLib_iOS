@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "6.5.7",
+  "version": "6.6.0",
   "channel": "zjys",
   "assets": [
     {
       "name": "ZJ_IFLYAdSDK.xcframework",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip",
-      "sha256": "0e6091e3d1cdded249b7d256f7a73bfbb8dc9569f057e7c81e8eecd801d3d2e0"
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+      "sha256": "1c9972f1b1e4adec4cad1afd3917d1d21248440249e732be5138bcda17250c80"
     }
   ]
 }

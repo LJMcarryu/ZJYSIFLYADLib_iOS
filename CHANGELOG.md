@@ -2,13 +2,15 @@
 
 ## [6.6.0] - 发布说明
 
+<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/fast-release-record.json"} -->
+
 开屏图片按展示区域适配。留白较大时完整显示图片，并用同图模糊背景填充留白。
 
 CocoaPods 用户请将 Podfile 中的旧版本声明替换为 `pod 'ZJ_IFLYAdSDK', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.podspec'`，再运行 `pod install`。
 
 ## [6.5.7] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.5.7","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/fast-release-record.json"} -->
+
 
 外置资源包恢复为 `ZJ_YSAdSDK.bundle`。从 6.5.6 手动升级时，请替换资源包并更新工程引用。
 

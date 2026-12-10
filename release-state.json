@@ -4,31 +4,47 @@
   "distributionBackend": "tos",
   "phase": "FAST_PUBLISHED",
   "verification": "not-run",
-  "version": "6.5.7",
+  "version": "6.6.0",
   "channel": "zjys",
   "repository": "LJMcarryu/ZJYSIFLYADLib_iOS",
-  "releaseRecordUrl": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/fast-release-record.json",
+  "releaseRecordUrl": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/fast-release-record.json",
   "assets": [
     {
-      "name": "ZJ_IFLYAdSDK-6.5.7.zip",
-      "size": 3521138,
-      "sha256": "58d919120c5d7718171d59982f749f0fb61cfbfbd8a2c09f31528af7e052ca36",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK-6.5.7.zip",
-      "key": "ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK-6.5.7.zip"
+      "name": "ZJ_IFLYAdSDK-6.6.0.zip",
+      "size": 3729476,
+      "sha256": "434d1f98dfacdf1fb151c2cd3314f4db9126e59fd8d299cb9f3f824def05159b",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK-6.6.0.zip",
+      "key": "ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK-6.6.0.zip"
     },
     {
       "name": "ZJ_IFLYAdSDK.xcframework.zip",
-      "size": 3482119,
-      "sha256": "0e6091e3d1cdded249b7d256f7a73bfbb8dc9569f057e7c81e8eecd801d3d2e0",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip",
-      "key": "ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip"
+      "size": 3692937,
+      "sha256": "1c9972f1b1e4adec4cad1afd3917d1d21248440249e732be5138bcda17250c80",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+      "key": "ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.xcframework.zip"
     },
     {
       "name": "checksums.txt",
       "size": 292,
-      "sha256": "ed401b7d3821dc8005ce27ef283f249862df9b3dc973b9eec1e1639796250932",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/checksums.txt",
-      "key": "ios_sdk/6.5.7/zjys/checksums.txt"
+      "sha256": "4c8b7a3437adfbdaea8809700306385ed3bfd642122a150dd7b43698c2fc81bf",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/checksums.txt",
+      "key": "ios_sdk/6.6.0/zjys/checksums.txt"
+    },
+    {
+      "name": "ZJ_IFLYAdSDK.podspec",
+      "size": 1180,
+      "sha256": "4e5f2c8087334bdcf67061858d5a1b003ee55e2c3aa4e8430c5a25a4c56b769a",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.podspec",
+      "key": "ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.podspec"
     }
-  ]
+  ],
+  "podspecDelivery": "tos",
+  "tosPodspec": {
+    "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.podspec",
+    "sha256": "4e5f2c8087334bdcf67061858d5a1b003ee55e2c3aa4e8430c5a25a4c56b769a",
+    "status": "verified"
+  },
+  "cocoapodsTrunk": {
+    "status": "not-in-scope"
+  }
 }

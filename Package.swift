@@ -7,7 +7,7 @@ import PackageDescription
 
 let package = Package(
     name: "ZJ_IFLYAdSDK",
-    // 6.5.7 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
+    // 6.6.0 目标二进制继续按 iOS 11 构建；资源由资源 target 同步投递。
     platforms: [
         .iOS("11.0"),
     ],
@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZJ_IFLYAdSDK",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.5.7/zjys/ZJ_IFLYAdSDK.xcframework.zip",
-            checksum: "0e6091e3d1cdded249b7d256f7a73bfbb8dc9569f057e7c81e8eecd801d3d2e0"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+            checksum: "1c9972f1b1e4adec4cad1afd3917d1d21248440249e732be5138bcda17250c80"
         ),
         .target(
             name: "ZJ_IFLYAdSDKResources",
