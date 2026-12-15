@@ -2,11 +2,11 @@
 
 Pod::Spec.new do |s|
   s.name     = 'ZJ_IFLYAdSDK'
-  s.version = '6.6.0'
+  s.version = '6.6.2-beta.1'
   s.summary  = 'ZJ_IFLYAdSDK —— ZJ 萤石媒体定制广告 SDK（开屏/插屏/信息流，含视频）。'
   s.homepage = 'https://github.com/LJMcarryu/ZJYSIFLYADLib_iOS'
   s.author   = { 'LJMcarryu' => 'jmliu6@iflytek.com' }
-  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/zjys/ZJ_IFLYAdSDK-6.6.0.zip', :sha256 => '434d1f98dfacdf1fb151c2cd3314f4db9126e59fd8d299cb9f3f824def05159b' }
+  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/zjys/ZJ_IFLYAdSDK-6.6.2-beta.1.zip', :sha256 => '8ea347cee090e75d9eac499dd5b50fcd22cd1171f78199a1f323879464281f47' }
   s.license  = { :type => 'MIT', :file => 'LICENSE' }
   s.platform = :ios, '11.0'
   s.static_framework = true
