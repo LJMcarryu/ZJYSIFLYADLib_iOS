@@ -2,7 +2,7 @@
   "podspecDelivery": "tos",
   "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FROZEN",
+  "phase": "CLOSED",
   "version": "6.6.2-beta.1",
   "channel": "zjys",
   "repository": "LJMcarryu/ZJYSIFLYADLib_iOS",
@@ -36,5 +36,8 @@
       "sha256": "cf0f284cd865b4bd49a2c40f1188fa7cbfa0bc65b40893a7e2fb97368f22306b",
       "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/zjys/ZJ_IFLYAdSDK.podspec"
     }
-  ]
+  ],
+  "distributionRevisionId": "8ff370bcc7fbb00573ebf2ac295aec1cee8befb8cfed8caf038ae999c5b67dca",
+  "verifyReceiptSha256": "ccfd75cca3552a138680355426e69f9f4df7e89a9af3d20930177d41737074b7",
+  "tagCommit": "17af797f8885442036384f29af09db1201b7f7f9"
 }
