@@ -1,14 +1,14 @@
 # ZJ 萤石广告 SDK
 
 <!-- ifly-formal-metadata:start -->
-当前版本：`6.6.2-beta.1`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
+当前版本：`6.6.2-beta.2`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
 
-<!-- ifly-release-status: {"version":"6.6.2-beta.1","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/zjys/release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.6.2-beta.2","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/zjys/release-record.json"} -->
 <!-- ifly-formal-metadata:end -->
 
 提供开屏、插屏和自渲染信息流，支持图片与视频素材，最低 iOS 11.0。
 
-本仓提供 `6.6.2-beta.1` 版本的接入材料，支持 Swift Package Manager（推荐）、CocoaPods 和手动集成。实际发布进度以 `release-state.json` 为准。
+本仓提供 `6.6.2-beta.2` 版本的接入材料，支持 Swift Package Manager（推荐）、CocoaPods 和手动集成。实际发布进度以 `release-state.json` 为准。
 
 ## 三种接入示例
 
