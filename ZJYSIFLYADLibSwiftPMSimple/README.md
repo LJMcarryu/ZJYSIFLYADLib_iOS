@@ -40,6 +40,10 @@ xcodebuild -workspace ZJYSIFLYADLibSwiftPMSimple.xcworkspace \
 
 ## 已验证范围
 
+`6.6.2`（2026-12-28）。从 GitHub 解析 Exact Version `6.6.2`，示例的 `Package.resolved` 固定同版 Tag，二进制从 TOS 下载。已在 iOS 18.5 模拟器和 iPhone 11（iOS 18.5）上完成安装与启动，并核对 App 内的 SDK 资源和隐私清单。实际广告加载和展示需使用宿主广告位联调。
+
+### 历史验证
+
 2026-11-24，固定 SDK `6.5.4`，使用 Xcode 26.2 完成 Debug 的 iOS Simulator arm64 和 iOS 设备 arm64 构建，并核对依赖身份、链接符号、资源及隐私清单。设备架构构建关闭代码签名。未安装或运行 App，未验证广告加载、填充、展示、点击跳转、签名分发、x86_64 或 iOS 11 设备运行。
 
 ## 版本维护

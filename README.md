@@ -1,7 +1,7 @@
 # ZJ 萤石广告 SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.6.2`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.6.2`。本仓 CocoaPods、SwiftPM 和手动示例已通过 iOS 18.5 模拟器及 iPhone 11 真机的安装与启动检查。广告加载和展示请使用宿主的实际广告位联调。
 
 <!-- ifly-release-status: {"version":"6.6.2","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2/zjys/fast-release-record.json"} -->
 
