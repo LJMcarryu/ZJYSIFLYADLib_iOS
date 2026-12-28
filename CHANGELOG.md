@@ -1,10 +1,14 @@
 # 更新记录
 
-<!-- ifly-formal-metadata:start -->
-当前版本：`6.6.2-beta.2`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
+## [6.6.2] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.6.2-beta.2","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/zjys/release-record.json"} -->
-<!-- ifly-formal-metadata:end -->
+<!-- ifly-release-status: {"version":"6.6.2","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2/zjys/fast-release-record.json"} -->
+
+修复插屏视频广告跳转其他 App 或切到后台后返回可能停播的问题。
+
+优化广告加载与视频首帧表现。
+
+SDK 自动生成的请求 ID 已改为 `AD_<UUID>`。如需获取请求时间，请读取时间字段。自行传入请求 ID 的接入方无需调整。
 
 ## [6.6.2-beta.2] - 发布说明
 

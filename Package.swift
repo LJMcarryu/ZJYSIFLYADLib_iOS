@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZJ_IFLYAdSDK",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/zjys/ZJ_IFLYAdSDK.xcframework.zip",
-            checksum: "a8dc0a668b479626899bad192fa3abcae2ea6a8a17d232d324e8bef3a2a13474"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2/zjys/ZJ_IFLYAdSDK.xcframework.zip",
+            checksum: "a96d8443a8f180b2387ce93f0e9ad2134b3e7f22be218212f6e4fa1ec543a747"
         ),
         .target(
             name: "ZJ_IFLYAdSDKResources",
